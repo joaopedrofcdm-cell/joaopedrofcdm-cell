@@ -98,10 +98,9 @@ Uso IA em todo o ciclo: planejar, programar, revisar, automatizar e atender.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=joaopedrofcdm-cell&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaopedrofcdm-cell&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=joaopedrofcdm-cell&theme=tokyonight&hide_border=true" />
+<img src="./metrics-overview.svg" alt="Visão geral / Overview" />
+<img src="./metrics-languages.svg" alt="Linguagens / Languages" />
+<img src="./metrics-calendar.svg" alt="Contribuições / Contributions" />
 
 </div>
 
